@@ -138,3 +138,5 @@ Contributions are welcome! Please open a Pull Request to add or update entries. 
 ## ⚠️ Disclaimer
 
 This list is provided for informational purposes only. Pricing, free tier limits, and company valuations/revenues are based on publicly available information and may change over time.
+# Awesome-Fine-Grained-Data-Access-Control
+
