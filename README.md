@@ -1,46 +1,46 @@
-# Awesome-Fine-Grained-Data-Access-Control
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Fine-Grained Data Access Control Banner" width="100%"/>
+</p>
 
-## Top Fine-Grained Data Access Control Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
+# 🔐 Awesome Fine-Grained Data Access Control
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Fine-Grained Authorization (FGA / ReBAC / ABAC / RBAC), Google Zanzibar-Inspired Relationship Engines, Policy-as-Code (Rego/Cedar), Dynamic Data Masking & Row/Column-Level Database Security, and Just-in-Time (JIT) Privileged Access*  
-
-**Last updated: December 2026**
-
-
+> **Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
+> *Focused on Fine-Grained Authorization (FGA / ReBAC / ABAC / RBAC), Google Zanzibar-Inspired Relationship Engines, Policy-as-Code (Rego/Cedar), Dynamic Data Masking & Row/Column-Level Database Security, and Just-in-Time (JIT) Privileged Access.*  
+> **Last updated: December 2026**
 
 This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Fine-Grained Data Access Control**. These authorization engines, policy decision points (PDPs), data security governance planes, and database proxies enforce attribute-based (ABAC), relationship-based (ReBAC), and role-based (RBAC) policies at runtime—controlling exactly which user, microservice, or AI agent can read or mutate specific rows, columns, files, or API fields.
 
-
-
-**Examples** include Palantir Foundry Information Access Controls (Markings & Mandatory Controls), Immuta, Privacera, Permit.io, Cerbos Cloud, AuthZed (SpiceDB Cloud), Oso Cloud, Cyral, Veza, and Opal Security (the category leaders). 
-
-
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, flagship Google Zanzibar relationship-based authorization servers (OpenFGA, SpiceDB, Ory Keto, Permify, Warrant), policy-as-code engines (Open Policy Agent, Cerbos, Cedar, Casbin), big-data & lakehouse row/column access governance (Apache Ranger, Lakekeeper/Apache Polaris), and database Row-Level Security & masking proxies (PostgreSQL RLS + pg_tle, ProxySQL, Teleport) — ideal for security architects, platform engineers, data governance leads, and backend developers.
-
-
+**Keywords:** `fine-grained authorization`, `ReBAC`, `ABAC`, `RBAC`, `Google Zanzibar`, `policy-as-code`, `row-level security`, `column masking`, `data access governance`, `JIT privileged access`, `OpenFGA`, `SpiceDB`, `OPA`, `Cedar`.
 
 Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
 
+---
 
+## 📑 Table of Contents
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
-## Table of Contents
+---
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
+## 📊 Sector Overview & Market Dynamics
 
-- [Open-Source GitHub Projects](#open-source-github-projects)
+- **Estimated Market Size:** The global **Fine-Grained Authorization (FGA) / Authorization-as-a-Service** market is valued at roughly **$2.3B–$2.6B** (2025–2026) and projected to reach ~$7B by the early 2030s (~17–18% CAGR), while the broader **Enterprise Data Access Governance** market sits at **$4.6B–$6.1B+** (~16–21% CAGR).
+- **Market Structure:** The sector is **moderately fragmented (low-to-medium concentration)** rather than winner-take-all. Cloud hyperscalers, legacy IAM incumbents, and specialized open-source/developer-first startups (ReBAC, policy-as-code, and AI-agent security) coexist, with no single vendor holding a monopoly.
 
-- [How to Contribute](#how-to-contribute)
+---
 
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,124 +55,86 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Cerbos Cloud](https://cerbos.dev)** | Managed control plane for the open-source Cerbos authorization engine offering collaborative YAML policy authoring, CI/CD testing, audit logs, and globally distributed policy decision points. | $25/month (Development plan, 100 MAPs) | Free forever PoC tier: 100 MAPs, 1 workspace, 2 developers, 2 simultaneous PDPs, 1-week logs (3-month trial expands limits) | ~$11M–$15.3M total funding (private valuation undisclosed) |
 | **[Oso Cloud](https://osohq.com)** | Developer-first authorization service combining a declarative Polar policy language with distributed relationship storage to enforce RBAC, ReBAC, and ABAC checks in milliseconds. | $149/month (Startup / Pro tier) | Free forever Developer tier: 4 concurrent requests, rate-limited reads/writes, 20s query timeout | Acquired by Tiny Ltd. (private valuation/revenue undisclosed) |
 
+---
 
+## 🔓 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*(Sorted by GitHub Stars descending)*
 
-
-
-- **[OpenFGA (`openfga/openfga`)](https://github.com)**  
-
-  Flagship CNCF open-source Google Zanzibar-inspired Relationship-Based Access Control (ReBAC) engine created by Auth0/Okta—providing expressive DSL modeling, SDKs, and sub-10ms authorization checks.
-
-
-
-- **[SpiceDB (`authzed/spicedb`)](https://github.com)**  
-
-  High-performance open-source Zanzibar-inspired permissions database written in Go featuring the Zed schema language, CockroachDB/PostgreSQL/Spanner storage drivers, and Zookie consistency tokens.
-
-
-
-- **[Open Policy Agent (`open-policy-agent/opa`)](https://github.com)**  
-
-  CNCF graduated general-purpose policy-as-code engine utilizing the declarative **Rego** language to evaluate fine-grained ABAC/RBAC data and API authorization policies anywhere.
-
-
-
-- **[Cerbos (`cerbos/cerbos`)](https://github.com)**  
-
-  Stateless, self-hosted open-source authorization engine written in Go evaluating human-readable YAML resource, principal, and derived-role policies with built-in test suites and audit logging.
-
-
-
-- **[Cedar (`cedar-policy/cedar`)](https://github.com)**  
-
-  Fast, formally verified open-source authorization policy language and evaluation engine created by AWS in Rust—designed for expressive, analyzable RBAC and ABAC permission rules.
-
-
-
-- **[Ory Keto (`ory/keto`)](https://github.com)**  
-
-  Cloud-native open-source implementation of Google Zanzibar written in Go providing gRPC/REST APIs for relation tuples, permission expansion trees, and multi-tenant ReBAC hierarchies.
-
-
-
-- **[Permify (`Permify/permify`)](https://github.com)**  
-
-  Modern open-source Google Zanzibar authorization service written in Go uniting entity-relationship modeling, attribute conditions (ABAC + ReBAC), and PostgreSQL storage.
-
-
-
-- **[Casbin (`casbin/casbin`)](https://github.com)**  
-
+- **[Casbin (`casbin/casbin`)](https://github.com/casbin/casbin)** <a href="https://github.com/casbin/casbin/stargazers"><img src="https://img.shields.io/github/stars/casbin/casbin?style=social&color=white" alt="GitHub stars"/></a>  
   Ubiquitous open-source authorization library supporting ACL, RBAC, ABAC, and ReBAC models across Go, Python, Node.js, Java, Rust, and .NET with dozens of database policy adapters.
 
+- **[Teleport (`gravitational/teleport`)](https://github.com/gravitational/teleport)** <a href="https://github.com/gravitational/teleport/stargazers"><img src="https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white" alt="GitHub stars"/></a>  
+  Identity-native infrastructure access platform providing Just-in-Time (JIT) privileged access, short-lived certificates, and fine-grained RBAC/session recording for databases, Kubernetes, and SSH.
 
+- **[Open Policy Agent (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** <a href="https://github.com/open-policy-agent/opa/stargazers"><img src="https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white" alt="GitHub stars"/></a>  
+  CNCF graduated general-purpose policy-as-code engine utilizing the declarative **Rego** language to evaluate fine-grained ABAC/RBAC data and API authorization policies anywhere.
 
-- **[Apache Ranger (`apache/ranger`)](https://github.com)**  
+- **[SpiceDB (`authzed/spicedb`)](https://github.com/authzed/spicedb)** <a href="https://github.com/authzed/spicedb/stargazers"><img src="https://img.shields.io/github/stars/authzed/spicedb?style=social&color=white" alt="GitHub stars"/></a>  
+  High-performance open-source Zanzibar-inspired permissions database written in Go featuring the Zed schema language, CockroachDB/PostgreSQL/Spanner storage drivers, and Zookie consistency tokens.
 
-  Industry-standard open-source big-data security framework enforcing centralized row-level filtering, dynamic column masking, and tag-based policies across Trino, Presto, Spark, Hive, and Kafka.
+- **[OpenFGA (`openfga/openfga`)](https://github.com/openfga/openfga)** <a href="https://github.com/openfga/openfga/stargazers"><img src="https://img.shields.io/github/stars/openfga/openfga?style=social&color=white" alt="GitHub stars"/></a>  
+  Flagship CNCF open-source Google Zanzibar-inspired Relationship-Based Access Control (ReBAC) engine created by Auth0/Okta—providing expressive DSL modeling, SDKs, and sub-10ms authorization checks.
 
-
-
-- **[OPAL (`permitio/opal` - Open Policy Administration Layer)](https://github.com)**  
-
-  Open-source real-time policy and data administration plane keeping distributed OPA and Cedar instances synchronized with Git policy repositories and live application data streams.
-
-
-
-- **[PostgreSQL Row-Level Security (`RLS`) & PostgreSQL Anonymizer (`dalibo/postgresql_anonymizer`)](https://github.com)**  
-
-  Native database-enforced row filtering (`CREATE POLICY`) paired with Dalibo's open-source dynamic and static data masking extension (`anon`) for transparent column-level PII obfuscation.
-
-
-
-- **[Teleport (`gravitational/teleport`)](https://github.com)**  
-
-  Enterprise open-source Zero-Trust Infrastructure Access and Just-in-Time (JIT) access request platform (Opal Security / Cyral alternative) enforcing short-lived database/SSH certificates, Slack access approvals, and full query audit logs.
-
-
-
-- **[Keycloak (`keycloak/keycloak`) & Authentik (`goauthentik/authentik`)](https://github.com)**  
-
-  Leading open-source Identity Providers supplying fine-grained OAuth2/UMA authorization services, dynamic user attributes/claims, and group hierarchies to downstream policy engines.
-
-
-
-- **[Kroxylicious (`kroxylicious/kroxylicious`)](https://github.com)**  
-
-  Extensible open-source Apache Kafka protocol proxy enforcing topic/record-level envelope encryption, multi-tenant virtual clusters, and fine-grained stream access controls.
-
-
-
-- **[Cube (`cube-js/cube`)](https://github.com)**  
-
-  Leading open-source universal semantic layer enforcing dynamic row-level security (`queryRewrite`) and member-level visibility rules across BI dashboards and AI data agents.
-
-
-
-- **[Apache Polaris (`apache/polaris`) & Lakekeeper (`lakekeeper/lakekeeper`)](https://github.com)**  
-
-  Open-source Apache Iceberg REST catalogs written in Java and Rust implementing fine-grained table/namespace RBAC, credential vending, and OpenFGA integration for lakehouse data.
-
-
-
-- **[Cartography (`cartography-cncf/cartography`)](https://github.com)**  
-
-  CNCF open-source asset and identity relationship graph (Veza authorization-graph alternative) mapping effective IAM permissions across cloud accounts, databases, and Kubernetes into Neo4j.
-
-
-
-- **[Vault / OpenBao (`openbao/openbao` - Transform & Transit Secrets Engines)](https://github.com)**  
-
-  Open-source encryption-as-a-service and tokenization engine enabling field-level Format-Preserving Encryption (FPE) and cryptographic column protection in databases.
-
-
-
-- **[Kyverno (`kyverno/kyverno`)](https://github.com)**  
-
+- **[Kyverno (`kyverno/kyverno`)](https://github.com/kyverno/kyverno)** <a href="https://github.com/kyverno/kyverno/stargazers"><img src="https://img.shields.io/github/stars/kyverno/kyverno?style=social&color=white" alt="GitHub stars"/></a>  
   CNCF graduated Kubernetes-native policy engine validating, mutating, and generating fine-grained workload and data-volume access policies via declarative YAML.
 
+- **[ProxySQL (`sysown/proxysql`)](https://github.com/sysown/proxysql)** <a href="https://github.com/sysown/proxysql/stargazers"><img src="https://img.shields.io/github/stars/sysown/proxysql?style=social&color=white" alt="GitHub stars"/></a>  
+  High-performance open-source MySQL/MariaDB proxy supporting query-level routing, firewalling, and fine-grained SQL access control rules.
 
+- **[Permify (`Permify/permify`)](https://github.com/Permify/permify)** <a href="https://github.com/Permify/permify/stargazers"><img src="https://img.shields.io/github/stars/Permify/permify?style=social&color=white" alt="GitHub stars"/></a>  
+  Modern open-source Google Zanzibar authorization service written in Go uniting entity-relationship modeling, attribute conditions (ABAC + ReBAC), and PostgreSQL storage.
 
-- **[Microsoft Presidio (`microsoft/presidio`)](https://github.com)**
+- **[Ory Keto (`ory/keto`)](https://github.com/ory/keto)** <a href="https://github.com/ory/keto/stargazers"><img src="https://img.shields.io/github/stars/ory/keto?style=social&color=white" alt="GitHub stars"/></a>  
+  Cloud-native open-source implementation of Google Zanzibar written in Go providing gRPC/REST APIs for relation tuples, permission expansion trees, and multi-tenant ReBAC hierarchies.
+
+- **[Cerbos (`cerbos/cerbos`)](https://github.com/cerbos/cerbos)** <a href="https://github.com/cerbos/cerbos/stargazers"><img src="https://img.shields.io/github/stars/cerbos/cerbos?style=social&color=white" alt="GitHub stars"/></a>  
+  Stateless, self-hosted open-source authorization engine written in Go evaluating human-readable YAML resource, principal, and derived-role policies with built-in test suites and audit logging.
+
+- **[OpenBao (`openbao/openbao`)](https://github.com/openbao/openbao)** <a href="https://github.com/openbao/openbao/stargazers"><img src="https://img.shields.io/github/stars/openbao/openbao?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source encryption-as-a-service and tokenization engine enabling field-level Format-Preserving Encryption (FPE) and cryptographic column protection in databases.
+
+- **[Microsoft Presidio (`microsoft/presidio`)](https://github.com/microsoft/presidio)** <a href="https://github.com/microsoft/presidio/stargazers"><img src="https://img.shields.io/github/stars/microsoft/presidio?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source PII detection, anonymization, and dynamic data masking SDK for text, images, and structured data pipelines.
+
+- **[Cartography (`cartography-cncf/cartography`)](https://github.com/cartography-cncf/cartography)** <a href="https://github.com/cartography-cncf/cartography/stargazers"><img src="https://img.shields.io/github/stars/cartography-cncf/cartography?style=social&color=white" alt="GitHub stars"/></a>  
+  CNCF open-source asset and identity relationship graph (Veza authorization-graph alternative) mapping effective IAM permissions across cloud accounts, databases, and Kubernetes into Neo4j.
+
+- **[Cedar (`cedar-policy/cedar`)](https://github.com/cedar-policy/cedar)** <a href="https://github.com/cedar-policy/cedar/stargazers"><img src="https://img.shields.io/github/stars/cedar-policy/cedar?style=social&color=white" alt="GitHub stars"/></a>  
+  Fast, formally verified open-source authorization policy language and evaluation engine created by AWS in Rust—designed for expressive, analyzable RBAC and ABAC permission rules.
+
+- **[Apache Ranger (`apache/ranger`)](https://github.com/apache/ranger)** <a href="https://github.com/apache/ranger/stargazers"><img src="https://img.shields.io/github/stars/apache/ranger?style=social&color=white" alt="GitHub stars"/></a>  
+  Enterprise-grade open-source framework enabling centralized row-level filtering, column masking, and tag-based access control across Hadoop, Spark, Hive, Trino, and Kafka.
+
+- **[Apache Polaris (`apache/polaris`)](https://github.com/apache/polaris)** <a href="https://github.com/apache/polaris/stargazers"><img src="https://img.shields.io/github/stars/apache/polaris?style=social&color=white" alt="GitHub stars"/></a>  
+  Open-source Iceberg-native catalog implementing fine-grained RBAC and credential vending for multi-engine data lakehouse tables.
+
+- **[Lakekeeper (`lakekeeper/lakekeeper`)](https://github.com/lakekeeper/lakekeeper)** <a href="https://github.com/lakekeeper/lakekeeper/stargazers"><img src="https://img.shields.io/github/stars/lakekeeper/lakekeeper?style=social&color=white" alt="GitHub stars"/></a>  
+  Rust-based Apache Iceberg REST catalog with built-in OpenFGA integration for fine-grained lakehouse table and namespace authorization.
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Fine-Grained-Data-Access-Control&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Fine-Grained-Data-Access-Control&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Fine-Grained Data Access Control**! 🙏  
+If you find this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your security, platform, and data engineering teams
+- ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, concise, and link to official sites or repositories.
+
+## ⚠️ Disclaimer
+
+This list is provided for informational purposes only. Pricing, free tier limits, and company valuations/revenues are based on publicly available information and may change over time.
