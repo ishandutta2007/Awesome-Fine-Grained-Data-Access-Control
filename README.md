@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Information Access Controls (Markings & CBAC)](https://palantir.com)**  
-
-  Mandatory classification-based and purpose-based access control system propagating security markings, project boundaries, and row/column policies automatically across datasets, Ontology objects, and AIP agents.
-
-
-
-- **[Immuta](https://immuta.com)**  
-
-  Automated Data Security Platform enforcing dynamic attribute-based access control (ABAC), row-level filtering, column masking, and differential privacy across Snowflake, Databricks, BigQuery, and Redshift.
-
-
-
-- **[Privacera](https://privacera.com)**  
-
-  Cloud data security and governance platform (built by the creators of Apache Ranger) providing centralized row/column-level permissions, PII discovery, and encryption across multi-cloud lakes and AI pipelines.
-
-
-
-- **[Permit.io](https://permit.io)**  
-
-  Full-stack Authorization-as-a-Service platform uniting RBAC, ABAC, and ReBAC policy modeling with a no-code UI, GitOps policy-as-code sync (OPA/Cedar), and low-latency edge PDPs.
-
-
-
-- **[Cerbos Cloud](https://cerbos.dev)**  
-
-  Managed control plane for the open-source Cerbos authorization engine offering collaborative YAML policy authoring, CI/CD testing, audit logs, and globally distributed policy decision points.
-
-
-
-- **[AuthZed (SpiceDB Dedicated & Serverless)](https://authzed.com)**  
-
-  Enterprise-managed Google Zanzibar relationship-based access control (ReBAC) service powered by SpiceDB for ultra-low-latency, globally consistent fine-grained permissions.
-
-
-
-- **[Oso Cloud](https://osohq.com)**  
-
-  Developer-first authorization service combining a declarative Polar policy language with distributed relationship storage to enforce RBAC, ReBAC, and ABAC checks in milliseconds.
-
-
-
-- **[Cyral](https://cyral.com)**  
-
-  Cloud-native data security proxy intercepting database and warehouse traffic to enforce SSO/MFA, row/column masking, query-level access policies, and real-time data activity monitoring.
-
-
-
-- **[Veza](https://veza.com)**  
-
-  Identity Security and Authorization Graph platform mapping effective permissions from identity providers down to individual cloud buckets, Snowflake tables, and SaaS records.
-
-
-
-- **[Opal Security](https://opal.dev)**  
-
-  Identity governance and Just-in-Time (JIT) access platform automating least-privilege approval workflows, time-bound role elevations, and access reviews across databases and cloud infrastructure.
+| Platform | Description | Starting Price | Free Tier / Trial Limits | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Foundry Information Access Controls (Markings & CBAC)](https://palantir.com)** | Mandatory classification-based and purpose-based access control system propagating security markings, project boundaries, and row/column policies automatically across datasets, Ontology objects, and AIP agents. | ~$10,000–$50,000+/month (enterprise contracts) | No permanent free tier; structured Pilots / AIP Bootcamps available by arrangement | Public (NYSE: PLTR); multi-billion-dollar annual revenue & tens/hundreds of billions market cap |
+| **[Veza](https://veza.com)** | Identity Security and Authorization Graph platform mapping effective permissions from identity providers down to individual cloud buckets, Snowflake tables, and SaaS records. | Enterprise subscription (custom quote per identity & data source) | No permanent free tier; guided PoC / custom demo via enterprise sales | ~$1B–$1.2B acquisition valuation by ServiceNow (Dec 2025); $808M Series D valuation |
+| **[Immuta](https://immuta.com)** | Automated Data Security Platform enforcing dynamic attribute-based access control (ABAC), row-level filtering, column masking, and differential privacy across Snowflake, Databricks, BigQuery, and Redshift. | Tens of thousands/year (enterprise quote by user & connector count) | No permanent free tier; guided PoC / free trial available upon request | $1B valuation (Series E); ~$110M–$114M est. annual revenue |
+| **[Privacera](https://privacera.com)** | Cloud data security and governance platform (built by the creators of Apache Ranger) providing centralized row/column-level permissions, PII discovery, and encryption across multi-cloud lakes and AI pipelines. | ~$100,000/year (AWS Marketplace Starter Pack) | No permanent free tier; enterprise PoC / free trial upon request | ~$22M–$38.5M est. ARR ($63M–$67M+ total funding) |
+| **[Opal Security](https://opal.dev)** | Identity governance and Just-in-Time (JIT) access platform automating least-privilege approval workflows, time-bound role elevations, and access reviews across databases and cloud infrastructure. | ~$120/user/year (AWS Marketplace) or $30,000/year (Opal Zero) | No permanent free tier; demo-based evaluation via sales | ~$10M–$17M+ est. annual revenue ($59M total funding) |
+| **[Cyral](https://cyral.com)** | Cloud-native data security proxy intercepting database and warehouse traffic to enforce SSO/MFA, row/column masking, query-level access policies, and real-time data activity monitoring. | ~$50/month (basic access control) to $525/month (Pro) | Free forever plan with basic database discovery and single-user limit | $25M acquisition by Varonis (Mar 2025); ~$5M–$10M est. pre-acquisition ARR |
+| **[Permit.io](https://permit.io)** | Full-stack Authorization-as-a-Service platform uniting RBAC, ABAC, and ReBAC policy modeling with a no-code UI, GitOps policy-as-code sync (OPA/Cedar), and low-latency edge PDPs. | $150/month (Startup tier, up to 10K–25K MAUs) | Free forever Community tier: 1,000 MAUs, 20 tenants, 3 environments, unlimited queries, 14-day logs | ~$40M est. valuation; ~$1.5M+ est. ARR ($14M+ total funding) |
+| **[AuthZed (SpiceDB Dedicated & Serverless)](https://authzed.com)** | Enterprise-managed Google Zanzibar relationship-based access control (ReBAC) service powered by SpiceDB for ultra-low-latency, globally consistent fine-grained permissions. | $2/hour (AuthZed Cloud pay-as-you-go) | No managed cloud free tier; self-hosted SpiceDB is free forever (Apache 2.0, unlimited) | ~$10M–$50M+ est. valuation; ~$3.4M–$4M est. ARR ($16M total funding) |
+| **[Cerbos Cloud](https://cerbos.dev)** | Managed control plane for the open-source Cerbos authorization engine offering collaborative YAML policy authoring, CI/CD testing, audit logs, and globally distributed policy decision points. | $25/month (Development plan, 100 MAPs) | Free forever PoC tier: 100 MAPs, 1 workspace, 2 developers, 2 simultaneous PDPs, 1-week logs (3-month trial expands limits) | ~$11M–$15.3M total funding (private valuation undisclosed) |
+| **[Oso Cloud](https://osohq.com)** | Developer-first authorization service combining a declarative Polar policy language with distributed relationship storage to enforce RBAC, ReBAC, and ABAC checks in milliseconds. | $149/month (Startup / Pro tier) | Free forever Developer tier: 4 concurrent requests, rate-limited reads/writes, 20s query timeout | Acquired by Tiny Ltd. (private valuation/revenue undisclosed) |
 
 
 
